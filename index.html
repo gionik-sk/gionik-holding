@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GioNik — Webový a AI vývoj</title>
+<meta name="description" content="GioNik s.r.o. — tvorba a správa webov, SEO, prístupnosť a AI riešenia nad vašimi dátami. Bratislava, Slovensko.">
+<meta property="og:title" content="GioNik — Web & AI engineering">
+<meta property="og:description" content="Websites that stay fast, secure and easy to find, and AI that works on your own data.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23040305'/%3E%3Ctext x='14' y='46' font-family='Arial,sans-serif' font-weight='700' font-size='38' fill='%23F1F1F1'%3EG%3C/text%3E%3Ccircle cx='50' cy='18' r='6' fill='%23FF6436'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#040305;--ash-dark:#3A383D;--ash:#908F90;--silver:#A4A3A5;--mist:#DCD6D6;--chalk:#F1F1F1;--ember:#FF6436;--r:12px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--ink)}
+  body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;color:var(--chalk);min-height:100vh;display:flex;flex-direction:column;
+       background:linear-gradient(180deg,var(--ink) 0%,#141216 55%,#1d1b20 100%);line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 28px}
+  header{padding:28px 0}
+  header .wrap{display:flex;justify-content:space-between;align-items:center}
+  .logo{font-weight:800;font-size:1.45rem;letter-spacing:-.02em;color:var(--chalk);text-decoration:none}
+  .logo .i{position:relative;display:inline-block}
+  .logo .i::after{content:"";position:absolute;left:50%;top:.08em;width:.26em;height:.26em;margin-left:-.13em;border-radius:50%;background:var(--ember)}
+  .logo .i span{color:transparent;position:relative}
+  .logo .i span::before{content:"ı";position:absolute;left:0;color:var(--chalk)}
+  .lang{display:flex;gap:4px;border:1px solid var(--ash-dark);border-radius:var(--r);padding:4px}
+  .lang button{background:none;border:0;color:var(--silver);font:inherit;font-size:.85rem;font-weight:600;padding:6px 10px;border-radius:8px;cursor:pointer}
+  .lang button[aria-pressed="true"]{background:var(--ash-dark);color:var(--chalk)}
+  .lang button:focus-visible,a:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+  main{flex:1;padding:56px 0 72px}
+  .eyebrow{color:var(--ash);font-size:.9rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
+  h1{font-size:clamp(2.2rem,5.4vw,3.9rem);line-height:1.08;font-weight:800;letter-spacing:-.035em;max-width:16ch}
+  .lead{margin-top:22px;font-size:clamp(1.05rem,1.6vw,1.25rem);color:var(--mist);max-width:56ch}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:52px}
+  .card{border:1px solid var(--ash-dark);border-radius:var(--r);padding:28px;background:rgba(58,56,61,.22)}
+  .card h2{font-size:1.15rem;font-weight:700;margin-bottom:14px}
+  .card ul{list-style:none}
+  .card li{padding:9px 0;border-top:1px solid rgba(164,163,165,.16);color:var(--mist)}
+  .card li:first-child{border-top:0}
+  .contact{margin-top:52px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
+  .contact p{color:var(--silver);flex-basis:100%}
+  .btn{display:inline-block;background:var(--chalk);color:var(--ink);font-weight:700;text-decoration:none;padding:14px 22px;border-radius:var(--r)}
+  .btn:hover{background:#fff}
+  .link{color:var(--chalk);font-weight:600;text-decoration:none;border-bottom:1px solid var(--ash)}
+  .link:hover{border-color:var(--ember)}
+  footer{border-top:1px solid var(--ash-dark);padding:24px 0;color:var(--ash);font-size:.85rem}
+  [data-lang]{display:none}
+  html[lang="sk"] [data-lang="sk"],html[lang="en"] [data-lang="en"]{display:revert}
+  @media (max-width:560px){main{padding-top:32px}.card{padding:22px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="GioNik">G<span class="i"><span>i</span></span>oNik</a>
+    <div class="lang" role="group" aria-label="Jazyk / Language">
+      <button type="button" data-set="sk" aria-pressed="true">SK</button>
+      <button type="button" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="eyebrow"><span data-lang="sk">GioNik s.r.o. · Bratislava</span><span data-lang="en">GioNik s.r.o. · Bratislava, Slovakia</span></p>
+
+    <h1><span data-lang="sk">Webový a AI vývoj pre rastúce firmy.</span><span data-lang="en">Web &amp; AI engineering for growing businesses.</span></h1>
+
+    <p class="lead">
+      <span data-lang="sk">Weby, ktoré zostanú rýchle, bezpečné a ľahko nájditeľné — a AI, ktorá pracuje s vašimi vlastnými dátami.</span>
+      <span data-lang="en">Websites that stay fast, secure and easy to find — and AI that works on your own data.</span>
+    </p>
+
+    <div class="grid">
+      <section class="card">
+        <h2><span data-lang="sk">Weby</span><span data-lang="en">Web</span></h2>
+        <ul>
+          <li><span data-lang="sk">Tvorba webov</span><span data-lang="en">Website builds</span></li>
+          <li><span data-lang="sk">Správa, údržba a bezpečnosť</span><span data-lang="en">Care plans, maintenance &amp; security</span></li>
+          <li><span data-lang="sk">SEO a výkon</span><span data-lang="en">SEO &amp; performance</span></li>
+          <li><span data-lang="sk">Prístupnosť (WCAG, EAA)</span><span data-lang="en">Accessibility (WCAG, EAA)</span></li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>AI</h2>
+        <ul>
+          <li><span data-lang="sk">AI asistenti nad vašimi dátami</span><span data-lang="en">AI assistants on your own data</span></li>
+          <li><span data-lang="sk">AI integrácie do produktov</span><span data-lang="en">AI features in your product</span></li>
+          <li><span data-lang="sk">AI automatizácie</span><span data-lang="en">AI automations</span></li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="contact">
+      <p><span data-lang="sk">Nový web pripravujem. Dovtedy mi napíšte priamo — odpoviem do 1–2 pracovných dní.</span><span data-lang="en">The new website is on its way. Until then, write to me directly — I reply within 1–2 business days.</span></p>
+      <a class="btn" href="mailto:info@gionik.sk">info@gionik.sk</a>
+      <a class="link" href="https://www.linkedin.com/in/giorgi-nikolozisvili-15a280197" rel="noopener">LinkedIn — Giorgi Nikolozišvili</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">GioNik s.r.o. · Bratislava, <span data-lang="sk">Slovensko</span><span data-lang="en">Slovakia</span> · IČO 54610311</div>
+</footer>
+
+<script>
+  (function(){
+    var html=document.documentElement, btns=document.querySelectorAll('[data-set]');
+    function set(l){html.lang=l;btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});
+      document.title=l==='en'?'GioNik — Web & AI engineering':'GioNik — Webový a AI vývoj';}
+    btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set)})});
+    var nav=(navigator.language||'').toLowerCase();
+    if(!/^(sk|cs)/.test(nav)) set('en');
+  })();
+</script>
+</body>
+</html>
